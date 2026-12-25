@@ -129,15 +129,13 @@
     copyBtn.addEventListener('click', function () {
       var label = copyBtn.querySelector('.copy-label');
       function done() {
-        copyBtn.classList.remove('copied');
-        void copyBtn.offsetWidth;
         copyBtn.classList.add('copied');
-        if (label) label.textContent = '✓ Copied';
+        if (label) label.textContent = 'Copied';
         clearTimeout(copyBtn._copyTimer);
         copyBtn._copyTimer = setTimeout(function () {
           copyBtn.classList.remove('copied');
           if (label) label.textContent = 'Copy';
-        }, 2100);
+        }, 2000);
       }
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(dlInput.value).then(done, function () {
@@ -579,14 +577,4 @@
     }
   }
 
-  // Liquid-glass specular highlight follows pointer across buttons
-  if (finePointer && !reduced) {
-    document.querySelectorAll('.btn').forEach(function (el) {
-      el.addEventListener('pointermove', function (e) {
-        var r = el.getBoundingClientRect();
-        el.style.setProperty('--mx', ((e.clientX - r.left) / r.width * 100) + '%');
-        el.style.setProperty('--my', ((e.clientY - r.top) / r.height * 100) + '%');
-      }, { passive: true });
-    });
-  }
 })();
