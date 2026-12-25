@@ -502,7 +502,7 @@
           if (d2 < link2) {
             var alpha = (1 - Math.sqrt(d2) / link) * 0.28;
             ctx.strokeStyle = (a.venom || b.venom)
-              ? 'rgba(140,220,40,' + alpha.toFixed(2) + ')'
+              ? 'rgba(150,224,48,' + alpha.toFixed(2) + ')'
               : 'rgba(124,58,237,' + alpha.toFixed(2) + ')';
             ctx.beginPath();
             ctx.moveTo(a.x, a.y);
@@ -510,7 +510,7 @@
             ctx.stroke();
           }
         }
-        ctx.fillStyle = a.venom ? 'rgba(182,255,59,.78)' : 'rgba(150,120,230,.66)';
+        ctx.fillStyle = a.venom ? 'rgba(168,240,58,.78)' : 'rgba(148,116,228,.64)';
         ctx.beginPath();
         ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
         ctx.fill();
