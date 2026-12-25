@@ -693,14 +693,20 @@ header.scrolled{background:rgba(7,5,13,.88);box-shadow:inset 0 1px 0 rgba(255,25
 
 /* About */
 .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
-.about-logo{border-radius:28px;padding:30px;text-align:center}
+.about-logo{border-radius:28px;padding:30px;text-align:center;position:sticky;top:96px}
 .about-wordmark{font-family:Anton,sans-serif;font-size:1.7rem;letter-spacing:.06em;color:#fff;margin:20px 0 2px}
 .about-wordmark span{color:var(--venom);text-shadow:0 0 18px rgba(182,255,59,.55)}
 .about-logo p{color:#9A93B3;font-family:"JetBrains Mono",monospace;font-size:.76rem;letter-spacing:.12em;margin:6px 0 0}
 blockquote{
-  margin:26px 0;padding:22px 26px;border-left:4px solid var(--venom);
+  margin:26px 0 22px;padding:22px 26px;border-left:4px solid var(--venom);
   border-radius:0 20px 20px 0;font-size:1.12rem;font-family:"Space Grotesk",sans-serif;line-height:1.5;color:#fff;
 }
+.story{display:grid;gap:15px;margin:0 0 26px;max-width:640px}
+.story p{margin:0;color:#C6BFD9;font-size:1rem;line-height:1.72}
+.story-sign{
+  margin-top:2px;font-family:"JetBrains Mono",monospace;font-size:.82rem;color:#9A93B3;letter-spacing:.03em;
+}
+.story-sign span{color:var(--venom)}
 .principles{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:12px}
 .principles li{border-radius:18px;padding:16px 20px;transition:transform .3s var(--ease-out),border-color .3s}
 .principles li:hover{transform:translateX(6px);border-color:rgba(182,255,59,.45)}
@@ -958,6 +964,7 @@ footer{background:var(--ink);color:#9A93B3;border-top:1px solid var(--line);padd
   section{padding:68px 0}
   .hero{padding:60px 0 92px}
   .hero-grid,.flagship,.about-grid,.policy-grid,.community-grid{grid-template-columns:1fr}
+  .about-logo{position:static}
   .steps,.trust-grid{grid-template-columns:1fr}
   .repo-grid,.posts-grid{grid-template-columns:1fr}
   .post-card-wide{grid-column:auto}
