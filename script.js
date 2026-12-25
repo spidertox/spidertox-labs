@@ -151,29 +151,21 @@
     });
   }
 
-  // Repository category filter pills
+  // Repository category filter pills (composes cleanly with SDF live search)
   var filterPills = Array.prototype.slice.call(document.querySelectorAll('.filter-pill[data-filter]'));
   var repoCards = Array.prototype.slice.call(document.querySelectorAll('#repo-grid .repo'));
-  var filterStatus = document.getElementById('filter-status');
   if (filterPills.length && repoCards.length) {
     filterPills.forEach(function (pill) {
       pill.addEventListener('click', function () {
         var cat = pill.getAttribute('data-filter');
-        var shown = 0;
         filterPills.forEach(function (p) {
           p.setAttribute('aria-pressed', p === pill ? 'true' : 'false');
         });
         repoCards.forEach(function (card) {
-          var match = cat === 'all' || card.getAttribute('data-category') === cat;
-          card.hidden = !match;
-          if (match) {
-            shown++;
-            card.classList.add('in');
-          }
+          var catMatch = cat === 'all' || card.getAttribute('data-category') === cat;
+          card.setAttribute('data-cat-match', catMatch ? 'true' : 'false');
         });
-        if (filterStatus) {
-          filterStatus.textContent = 'Showing ' + shown + (shown === 1 ? ' repository' : ' repositories');
-        }
+        document.dispatchEvent(new CustomEvent('repo-filter-change'));
       });
     });
   }
@@ -291,9 +283,10 @@
 
   // Scroll reveal (only hide elements currently below the viewport)
   if (!reduced && 'IntersectionObserver' in window) {
+/* Add post cards to reveal & tilt */
     var targets = Array.prototype.slice.call(document.querySelectorAll(
       'section .wrap > .eyebrow, section .wrap > h2, section .wrap > .lede,' +
-      ' .step, .demo-console, .shot, .flagship, .repo, .kshana, .tcard, .pcard, .comm-card, .about-grid > div, .final .wrap > *'
+      ' .step, .demo-console, .shot, .flagship, .repo, .kshana, .tcard, .pcard, .post-card, .comm-card, .about-grid > div, .final .wrap > *'
     ));
     var revealIo = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
@@ -311,7 +304,7 @@
         return;
       }
       el.classList.add('reveal');
-      if (el.matches('.step,.tcard,.pcard,.repo,.shot')) {
+      if (el.matches('.step,.tcard,.pcard,.repo,.post-card,.shot')) {
         el.style.transitionDelay = ((i % 4) * 55) + 'ms';
       }
       revealIo.observe(el);

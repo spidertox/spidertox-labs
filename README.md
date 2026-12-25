@@ -65,7 +65,8 @@ The website is intentionally simple and dependency-free:
 
 - **HTML** — semantic page structure, Open Graph metadata, accessible tabs & lightbox (`index.html`, `404.html`)
 - **CSS** — consolidated dark poster + liquid-glass design system (`style.css`)
-- **JavaScript** — phone demo, synced console, lightbox, repo filters, spider-web canvas, and opt-in tilt (`script.js`)
+- **JavaScript** — phone demo, synced console, lightbox, repo filters, spider-web canvas, opt-in tilt (`script.js`), and a 2D SDF smoked-glass engine (`sdf-glass.js`) for the Live Search orb and Share Bloom hub
+- **SEO & structured data** — Open Graph card (`assets/og-card.jpg`) plus JSON-LD linking SpiderTox Labs, Krishna, Intelli, and real Hacker News / DEV.to / Reddit posts
 - **Assets** — optimized, metadata-stripped WebP/PNG images and a 1200×630 social preview card (`assets/`)
 - **Hosting config** — security and caching headers for Cloudflare Pages (`_headers`)
 
@@ -78,6 +79,7 @@ spidertox-labs/
 ├── index.html      # Main page structure, SEO & Open Graph tags
 ├── style.css       # Design system, dark poster + liquid-glass UI
 ├── script.js       # Interactions, lightbox, filters, canvas & tilt
+├── sdf-glass.js    # 2D SDF smoked optical glass (Live Search + Share Bloom)
 ├── 404.html        # Custom 404 page
 ├── _headers        # Cloudflare Pages security & cache headers
 ├── assets/         # Optimized WebP artwork, favicons, screenshots, OG card

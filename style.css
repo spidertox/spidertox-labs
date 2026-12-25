@@ -708,6 +708,122 @@ blockquote{
 .principles span{color:var(--muted);display:block;font-size:.94rem;margin-top:2px}
 .about-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
 
+/* Build log & discussions + SDF optical glass controls */
+.posts{background:linear-gradient(180deg,#0A0713,#07050D);border-top:1px solid var(--line)}
+.posts-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:42px}
+.post-card{
+  display:flex;flex-direction:column;gap:10px;text-decoration:none;color:#fff;
+  border-radius:20px;padding:22px 24px;
+  border:1px solid rgba(255,255,255,.11);
+  background:linear-gradient(165deg,rgba(255,255,255,.06),rgba(255,255,255,.015) 48%,rgba(0,0,0,.28)),#110D20;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.10),0 18px 42px rgba(0,0,0,.36);
+  transition:transform .24s var(--ease-out),border-color .2s,box-shadow .24s;
+}
+.post-card:hover{
+  transform:translateY(-3px);
+  border-color:rgba(182,255,59,.45);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.14),0 24px 48px rgba(0,0,0,.48);
+}
+.post-card-wide{grid-column:1/-1}
+.post-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-family:"JetBrains Mono",monospace;font-size:.7rem;color:var(--dim)}
+.platform{
+  display:inline-flex;align-items:center;padding:3px 9px;border-radius:6px;font-weight:600;letter-spacing:.04em;
+  border:1px solid transparent;
+}
+.platform-dev{background:rgba(124,58,237,.18);color:#D5C2FF;border-color:rgba(124,58,237,.4)}
+.platform-hn{background:rgba(255,102,0,.14);color:#FFAD70;border-color:rgba(255,102,0,.36)}
+.platform-reddit{background:rgba(255,69,0,.14);color:#FFA085;border-color:rgba(255,69,0,.34)}
+.post-card h3{font-size:1.1rem;line-height:1.25;color:#fff}
+.post-card p{margin:0;color:var(--muted);font-size:.92rem;line-height:1.55}
+.post-read{
+  margin-top:auto;padding-top:8px;display:inline-flex;align-items:center;gap:6px;
+  font-family:"Space Grotesk",Inter,sans-serif;font-size:.86rem;font-weight:600;color:var(--venom);
+}
+.post-read .ico{width:13px;height:13px}
+.post-card:hover .post-read .ico{transform:translate(2px,-2px)}
+
+/* Shared SDF Canvas container */
+.sdf-canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+
+/* Widget 1: Live Search SDF Optical Glass Bar */
+.search-sdf-row{display:flex;justify-content:flex-end;margin:-6px 0 8px}
+.search-sdf{position:relative;width:min(100%,340px);height:108px;z-index:2}
+.search-orb-btn,.search-sdf-clear,.search-bud-pill,.search-sdf-input{
+  position:absolute;top:0;left:0;z-index:2;
+}
+.search-orb-btn{
+  width:40px;height:40px;min-height:40px;border:none;border-radius:999px;padding:0;
+  background:transparent;color:#ECE9F5;display:grid;place-items:center;
+  transition:color .16s;
+}
+.search-orb-btn:hover,.search-sdf:focus-within .search-orb-btn{color:var(--venom)}
+.search-sdf-input{
+  height:38px;border:none;background:transparent;color:#fff;padding:0 4px;
+  font-family:Inter,system-ui,sans-serif;font-size:.88rem;opacity:0;pointer-events:none;
+  transition:opacity .18s;
+}
+.search-sdf-input::placeholder{color:#8E86AA}
+.search-sdf-input:focus{outline:none}
+.search-sdf-input::-webkit-search-cancel-button{display:none}
+.search-sdf.is-open .search-sdf-input{pointer-events:auto}
+.search-sdf-clear{
+  width:34px;height:34px;min-height:34px;border:none;border-radius:999px;padding:0;
+  background:transparent;color:#A79FC0;display:grid;place-items:center;opacity:0;pointer-events:none;
+}
+.search-sdf.is-open .search-sdf-clear{pointer-events:auto}
+.search-sdf-clear:hover{color:#fff}
+.search-bud-pill{
+  width:104px;height:28px;display:inline-flex;align-items:center;justify-content:center;gap:5px;
+  font-family:"JetBrains Mono",monospace;font-size:.7rem;font-weight:600;color:var(--venom);
+  opacity:0;pointer-events:none;white-space:nowrap;
+}
+.search-bud-pill.is-zero{color:#FF9A8B}
+.search-bud-ico{width:13px;height:13px;flex:none}
+.search-bud-ico[data-state="zero"]{display:none}
+
+.repo-empty{
+  margin-top:16px;padding:28px 20px;border-radius:18px;text-align:center;
+  border:1px dashed rgba(255,255,255,.16);background:rgba(255,255,255,.025);
+}
+.repo-empty[hidden]{display:none}
+.repo-empty p{margin:0 0 14px;color:var(--muted)}
+
+/* Widget 2: Share Bloom SDF Optical Glass Hub */
+.bloom-wrap{margin-top:46px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.bloom-eyebrow{
+  font-family:"JetBrains Mono",monospace;font-size:.72rem;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--dim);margin:0 0 4px;
+}
+.bloom-sdf{position:relative;width:min(100%,340px);height:196px}
+.bloom-trigger{
+  position:absolute;top:0;left:0;z-index:3;height:48px;min-height:48px;padding:0 18px;
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  border:none;border-radius:999px;background:transparent;color:#F2EFFA;
+  font-family:"Space Grotesk",Inter,sans-serif;font-size:.9rem;font-weight:600;letter-spacing:-.01em;
+  white-space:nowrap;
+}
+.bloom-trigger:hover{color:var(--venom)}
+.bloom-ico-close{display:none}
+.bloom-sdf.is-open .bloom-ico-open{display:none}
+.bloom-sdf.is-open .bloom-ico-close{display:block}
+.bloom-sat{
+  position:absolute;top:0;left:0;z-index:2;width:48px;height:48px;min-height:48px;padding:0;
+  border:none;border-radius:999px;background:transparent;color:#ECE9F5;
+  display:grid;place-items:center;text-decoration:none;opacity:0;pointer-events:none;
+  transition:color .16s;
+}
+.bloom-sdf.is-open .bloom-sat{pointer-events:auto}
+.bloom-sat:hover{color:var(--venom)}
+.bloom-sat-txt{font-family:"Space Grotesk",sans-serif;font-weight:700;font-size:1.05rem;line-height:1}
+.bloom-sat .ico-check{display:none}
+.bloom-sat.copied{color:var(--venom)}
+.bloom-sat.copied .ico-copy{display:none}
+.bloom-sat.copied .ico-check{display:block}
+.bloom-toast{
+  position:absolute;left:50%;bottom:0;transform:translateX(-50%);
+  font-family:"JetBrains Mono",monospace;font-size:.72rem;color:var(--venom);min-height:16px;
+}
+
 /* Policy */
 .policy-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:44px}
 .pcard{border-radius:var(--radius);padding:30px;transition:transform .4s var(--spring),border-color .3s}
@@ -843,7 +959,9 @@ footer{background:var(--ink);color:#9A93B3;border-top:1px solid var(--line);padd
   .hero{padding:60px 0 92px}
   .hero-grid,.flagship,.about-grid,.policy-grid,.community-grid{grid-template-columns:1fr}
   .steps,.trust-grid{grid-template-columns:1fr}
-  .repo-grid{grid-template-columns:1fr}
+  .repo-grid,.posts-grid{grid-template-columns:1fr}
+  .post-card-wide{grid-column:auto}
+  .search-sdf-row{justify-content:center;margin-top:0}
   .shots-grid{grid-template-columns:1fr;max-width:380px}
   .kshana{grid-template-columns:1fr;text-align:left;padding:28px 24px}
   .kshana img{width:96px;height:96px}
@@ -946,5 +1064,11 @@ footer{background:var(--ink);color:#9A93B3;border-top:1px solid var(--line);padd
   #cursor-glow,#web-canvas,#tilt-btn{display:none!important}
   .poster-card{transform:rotate(-4deg)}
   .spider-3d,.chip{transform:none}
+  .search-sdf,.bloom-sdf{display:flex;align-items:center;justify-content:center;gap:10px;height:auto;width:100%;flex-wrap:wrap;padding:12px 0}
+  .sdf-canvas{display:none}
+  .search-orb-btn,.search-sdf-clear,.search-bud-pill,.search-sdf-input,.bloom-trigger,.bloom-sat{position:static;transform:none!important;opacity:1!important;pointer-events:auto!important;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);border-radius:10px}
+  .search-sdf-input{width:190px!important;padding:0 10px}
+  .bloom-sat{width:44px;height:44px}
+  .bloom-toast{position:static;transform:none}
   .phone{transform:rotate(2.5deg)}
 }

@@ -30,6 +30,93 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "#org",
+      "name": "SpiderTox Labs",
+      "description": "Developer tools that fit in your pocket. Makers of Intelli, an open-source coding workspace for Android.",
+      "logo": "assets/logo-3d.webp",
+      "sameAs": [
+        "https://github.com/spidertox",
+        "https://dev.to/spidertox",
+        "https://t.me/spidertoxlabs",
+        "https://discord.gg/TvtxRqtPv",
+        "https://www.instagram.com/krx.builds"
+      ]
+    },
+    {
+      "@type": "Person",
+      "@id": "#krishna",
+      "name": "Krishna",
+      "alternateName": "spidertox",
+      "affiliation": { "@id": "#org" },
+      "sameAs": [
+        "https://github.com/spidertox",
+        "https://dev.to/spidertox",
+        "https://news.ycombinator.com/user?id=spidertox",
+        "https://www.instagram.com/krx.builds"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "#intelli-app",
+      "name": "Intelli",
+      "operatingSystem": "Android",
+      "applicationCategory": "DeveloperApplication",
+      "url": "https://spidertox.github.io/Intelli",
+      "downloadUrl": "https://github.com/spidertox/Intelli/releases",
+      "codeRepository": "https://github.com/spidertox/Intelli",
+      "author": { "@id": "#krishna" },
+      "publisher": { "@id": "#org" },
+      "subjectOf": [
+        {
+          "@type": "DiscussionForumPosting",
+          "headline": "Can anyone help me with my Intelli project?",
+          "url": "https://news.ycombinator.com/item?id=50685735",
+          "datePublished": "2026-11-29",
+          "author": { "@id": "#krishna" },
+          "publisher": { "@type": "Organization", "name": "Hacker News" }
+        },
+        {
+          "@type": "TechArticle",
+          "headline": "Building in Public: The \"Bumpy Train\" UX Problem and Handling AI Schema Drift",
+          "url": "https://dev.to/spidertox/building-in-public-the-bumpy-train-ux-problem-and-handling-ai-schema-drift-2312",
+          "datePublished": "2026-12-13",
+          "author": { "@id": "#krishna" },
+          "publisher": { "@type": "Organization", "name": "DEV Community" }
+        },
+        {
+          "@type": "TechArticle",
+          "headline": "The Pain of Coding on a Phone: How I Built a Native AI Agent Workspace for Android",
+          "url": "https://dev.to/spidertox/the-pain-of-coding-on-a-phone-how-i-built-a-native-ai-agent-workspace-for-android-3iap",
+          "datePublished": "2026-12-06",
+          "author": { "@id": "#krishna" },
+          "publisher": { "@type": "Organization", "name": "DEV Community" }
+        },
+        {
+          "@type": "TechArticle",
+          "headline": "How I Built a Mobile Workspace to Run Claude Code and AI Agents on Android",
+          "url": "https://dev.to/spidertox/how-i-built-a-mobile-workspace-to-run-claude-code-and-ai-agents-on-android-4p14",
+          "datePublished": "2026-12-03",
+          "author": { "@id": "#krishna" },
+          "publisher": { "@type": "Organization", "name": "DEV Community" }
+        },
+        {
+          "@type": "DiscussionForumPosting",
+          "headline": "I built an Android app to run AI coding agents on your phone",
+          "url": "https://www.reddit.com/r/AI_Application/comments/1yt4h2o/i_built_an_android_app_to_run_ai_coding_agents_on/",
+          "author": { "@id": "#krishna" },
+          "publisher": { "@type": "Organization", "name": "Reddit" }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -50,8 +137,8 @@
       <a href="#products">Products</a>
       <a href="#intelli">Intelli</a>
       <a href="#kshana">KSHANA</a>
-      <a href="#about">About</a>
-      <a href="#open-source">Trust</a>
+      <a href="#about">Story</a>
+      <a href="#posts">Posts</a>
       <a href="#community">Community</a>
       <a class="gh" href="https://github.com/spidertox" target="_blank" rel="noopener noreferrer">GitHub <svg class="ico ico-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5"/><path d="M6.5 5H11v4.5"/></svg></a>
     </nav>
@@ -277,6 +364,22 @@
         <button class="filter-pill" type="button" data-filter="companion" aria-pressed="false">Companion <span>3</span></button>
       </div>
     </div>
+    <div class="search-sdf-row">
+      <div class="search-sdf" id="search-sdf">
+        <canvas class="sdf-canvas" aria-hidden="true"></canvas>
+        <span class="search-bud-pill" aria-hidden="true">
+          <svg class="search-bud-ico" data-state="ok" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 8.5 3 3 6-6.5"/></svg>
+          <span class="search-bud-text">10 found</span>
+        </span>
+        <button class="search-orb-btn" type="button" aria-expanded="false" aria-controls="repo-search-input" aria-label="Search repositories">
+          <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="7.2" cy="7.2" r="4.5"/><path d="m10.7 10.7 3 3"/></svg>
+        </button>
+        <input class="search-sdf-input" id="repo-search-input" type="search" placeholder="Search repos… (press /)" autocomplete="off" spellcheck="false" tabindex="-1" aria-label="Search Intelli repositories">
+        <button class="search-sdf-clear" type="button" tabindex="-1" aria-label="Clear or close search">
+          <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M4.2 4.2 11.8 11.8"/><path d="M11.8 4.2 4.2 11.8"/></svg>
+        </button>
+      </div>
+    </div>
     <p class="sr-only" id="filter-status" aria-live="polite">Showing 10 repositories</p>
 
     <div class="repo-grid" id="repo-grid">
@@ -320,6 +423,10 @@
         <span><span class="kind">Companion</span><h3>Termux Bootstrap</h3><p>Bootstrap packages powering Intelli's on-device Linux environment.</p></span>
         <span class="go" aria-hidden="true"><svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11 11 5"/><path d="M6.5 5H11v4.5"/></svg></span>
       </a>
+    </div>
+    <div class="repo-empty" id="repo-empty" hidden>
+      <p>No repositories match that filter and search.</p>
+      <button class="btn btn-outline" id="repo-empty-reset" type="button">Reset filters</button>
     </div>
     <p class="companion-note">Companion tools build on upstream <a href="https://termux.dev" target="_blank" rel="noopener noreferrer">Termux</a> projects — full credit and licenses belong to their original authors.</p>
 
@@ -379,6 +486,88 @@
       <div class="about-cta">
         <a class="btn btn-outline" href="https://github.com/spidertox" target="_blank" rel="noopener noreferrer"><span>Krishna on GitHub</span><svg class="ico ico-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5"/><path d="M6.5 5H11v4.5"/></svg></a>
         <a class="btn btn-outline" href="https://www.instagram.com/krx.builds" target="_blank" rel="noopener noreferrer"><span>Instagram @krx.builds</span><svg class="ico ico-ext" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5"/><path d="M6.5 5H11v4.5"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WRITING & DISCUSSIONS (SEO + Build Log) -->
+<section class="posts" id="posts" aria-labelledby="posts-h">
+  <div class="wrap">
+    <p class="eyebrow">Build log &amp; discussions</p>
+    <h2 id="posts-h">Read the story behind the code.</h2>
+    <p class="lede">Every post below is real and public — from the first Hacker News help thread to DEV.to architecture breakdowns and Reddit feedback.</p>
+    <div class="posts-grid">
+      <a class="post-card" href="https://dev.to/spidertox/building-in-public-the-bumpy-train-ux-problem-and-handling-ai-schema-drift-2312" target="_blank" rel="noopener noreferrer">
+        <div class="post-meta">
+          <span class="platform platform-dev">DEV.to</span>
+          <time datetime="2026-12-13">Dec 13, 2026</time>
+        </div>
+        <h3>Building in Public: The “Bumpy Train” UX Problem and Handling AI Schema Drift</h3>
+        <p>How one honest comment about accidental swipe approvals reshaped Intelli’s 5-second Undo and diff safety.</p>
+        <span class="post-read">Read post <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5"/><path d="M6.5 5H11v4.5"/></svg></span>
+      </a>
+      <a class="post-card" href="https://dev.to/spidertox/the-pain-of-coding-on-a-phone-how-i-built-a-native-ai-agent-workspace-for-android-3iap" target="_blank" rel="noopener noreferrer">
+        <div class="post-meta">
+          <span class="platform platform-dev">DEV.to</span>
+          <time datetime="2026-12-06">Dec 6, 2026</time>
+        </div>
+        <h3>The Pain of Coding on a Phone: How I Built a Native AI Agent Workspace for Android</h3>
+        <p>Why SSH on a 6-inch screen breaks down — and building a native Android workspace instead of wrapping a raw terminal.</p>
+        <span class="post-read">Read post <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5"/><path d="M6.5 5H11v4.5"/></svg></span>
+      </a>
+      <a class="post-card" href="https://dev.to/spidertox/how-i-built-a-mobile-workspace-to-run-claude-code-and-ai-agents-on-android-4p14" target="_blank" rel="noopener noreferrer">
+        <div class="post-meta">
+          <span class="platform platform-dev">DEV.to</span>
+          <time datetime="2026-12-03">Dec 3, 2026</time>
+        </div>
+        <h3>How I Built a Mobile Workspace to Run Claude Code and AI Agents on Android</h3>
+        <p>Deep dive under the hood: Termux Linux userland, structured agent UI, and keeping everything on-device.</p>
+        <span class="post-read">Read post <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5"/><path d="M6.5 5H11v4.5"/></svg></span>
+      </a>
+      <a class="post-card" href="https://news.ycombinator.com/item?id=50685735" target="_blank" rel="noopener noreferrer">
+        <div class="post-meta">
+          <span class="platform platform-hn">Hacker News</span>
+          <time datetime="2026-11-29">Nov 29, 2026</time>
+        </div>
+        <h3>Can anyone help me with my Intelli project?</h3>
+        <p>Asking the HN community openly for feedback and help while building Intelli in the open.</p>
+        <span class="post-read">View thread <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5"/><path d="M6.5 5H11v4.5"/></svg></span>
+      </a>
+      <a class="post-card post-card-wide" href="https://www.reddit.com/r/AI_Application/comments/1yt4h2o/i_built_an_android_app_to_run_ai_coding_agents_on/" target="_blank" rel="noopener noreferrer">
+        <div class="post-meta">
+          <span class="platform platform-reddit">Reddit · r/AI_Application</span>
+        </div>
+        <h3>I built an Android app to run AI coding agents on your phone</h3>
+        <p>Community discussion sharing Intelli directly with developers — honest tradeoffs, ARM64 support, and mobile coding reality.</p>
+        <span class="post-read">Open discussion <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11 11 5"/><path d="M6.5 5H11v4.5"/></svg></span>
+      </a>
+    </div>
+
+    <!-- Smoked Optical Glass Share Bloom (2D SDF) -->
+    <div class="bloom-wrap">
+      <p class="bloom-eyebrow">Share &amp; follow the discussions</p>
+      <div class="bloom-sdf" id="bloom-sdf">
+        <canvas class="sdf-canvas" aria-hidden="true"></canvas>
+        <a class="bloom-sat" href="https://news.ycombinator.com/item?id=50685735" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true" aria-label="Open Hacker News thread" title="Hacker News">
+          <span class="bloom-sat-txt">Y</span>
+        </a>
+        <a class="bloom-sat" href="https://dev.to/spidertox" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true" aria-label="Open DEV.to profile" title="DEV.to">
+          <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m5.5 4.5-3.5 3.5 3.5 3.5"/><path d="m10.5 4.5 3.5 3.5-3.5 3.5"/></svg>
+        </a>
+        <a class="bloom-sat" href="https://www.reddit.com/r/AI_Application/comments/1yt4h2o/i_built_an_android_app_to_run_ai_coding_agents_on/" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true" aria-label="Open Reddit discussion" title="Reddit">
+          <svg class="ico" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 7.5a5.5 5.5 0 0 1-8.1 4.8L2.5 13l.7-2.6A5.5 5.5 0 1 1 13.5 7.5Z"/></svg>
+        </a>
+        <button class="bloom-sat" type="button" data-bloom-copy tabindex="-1" aria-hidden="true" aria-label="Copy page link" title="Copy link">
+          <svg class="ico ico-copy" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5.5" y="5.5" width="8" height="8" rx="1.6"/><path d="M3 10.5H2.8A1.3 1.3 0 0 1 1.5 9.2V2.8A1.3 1.3 0 0 1 2.8 1.5h6.4a1.3 1.3 0 0 1 1.3 1.3V3"/></svg>
+          <svg class="ico ico-check" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3.5 8.5 3 3 6-6.5"/></svg>
+        </button>
+        <button class="bloom-trigger" type="button" aria-expanded="false" aria-label="Toggle share and discussion links">
+          <svg class="ico bloom-ico-open" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="3.5" r="1.8"/><circle cx="4" cy="8" r="1.8"/><circle cx="12" cy="12.5" r="1.8"/><path d="m5.6 7.1 4.8-2.7"/><path d="m5.6 8.9 4.8 2.7"/></svg>
+          <svg class="ico bloom-ico-close" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4.2 4.2 11.8 11.8"/><path d="M11.8 4.2 4.2 11.8"/></svg>
+          <span class="bloom-trigger-label">Share &amp; follow</span>
+        </button>
+        <span class="bloom-toast" aria-live="polite"></span>
       </div>
     </div>
   </div>
@@ -515,6 +704,7 @@
   </div>
 </dialog>
 
+<script src="sdf-glass.js" defer></script>
 <script src="script.js" defer></script>
 </body>
 </html>
