@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo-3d.svg" alt="SpiderTox Labs logo" width="180" />
+<img src="assets/logo-3d.webp" alt="SpiderTox Labs logo" width="180" />
 
 # SpiderTox Labs
 
@@ -22,7 +22,7 @@ SpiderTox Labs builds developer tools, especially coding on a phone. Our flagshi
 
 We build in the open and publish the source. No fake users, no fake clients, no fake awards — just real tools, honest status, and steady releases.
 
-This repository contains the official **SpiderTox Labs website**: a fast, static, animated site with a liquid-glass UI, a live Intelli phone preview, and mobile 3D tilt effects.
+This repository contains the official **SpiderTox Labs website**: a fast, static, animated site with a liquid-glass UI, a live Intelli phone preview, screenshot lightbox, repository filters, and opt-in mobile 3D tilt effects.
 
 ## Products
 
@@ -63,32 +63,43 @@ This repository contains the official **SpiderTox Labs website**: a fast, static
 
 The website is intentionally simple and dependency-free:
 
-- **HTML** — page structure and content (`index.html`)
-- **CSS** — design system, liquid-glass UI, 3D depth, and animation (`style.css`)
-- **JavaScript** — phone demo, typing terminal, spider-web canvas, and mobile tilt (`script.js`)
+- **HTML** — semantic page structure, Open Graph metadata, accessible tabs & lightbox (`index.html`, `404.html`)
+- **CSS** — consolidated dark poster + liquid-glass design system (`style.css`)
+- **JavaScript** — phone demo, synced console, lightbox, repo filters, spider-web canvas, and opt-in tilt (`script.js`)
+- **Assets** — optimized, metadata-stripped WebP/PNG images and a 1200×630 social preview card (`assets/`)
+- **Hosting config** — security and caching headers for Cloudflare Pages (`_headers`)
 
-No framework, no build step, no tracking scripts. Just three files and the assets folder.
+No framework, no build step, no tracking scripts.
 
 ## Project structure
 
 ```text
 spidertox-labs/
-├── index.html      # Page structure (HTML)
-├── style.css       # Design, liquid-glass UI, 3D and animation (CSS)
-├── script.js       # Interactions, phone demo and tilt (JavaScript)
-├── assets/         # Logo, spider artwork, Intelli screenshots, KSHANA logo
+├── index.html      # Main page structure, SEO & Open Graph tags
+├── style.css       # Design system, dark poster + liquid-glass UI
+├── script.js       # Interactions, lightbox, filters, canvas & tilt
+├── 404.html        # Custom 404 page
+├── _headers        # Cloudflare Pages security & cache headers
+├── assets/         # Optimized WebP artwork, favicons, screenshots, OG card
 └── README.md       # You are here
 ```
 
 ## Run locally
 
-Open `index.html` directly in a browser, or serve the folder:
+Serve the folder with any static server:
 
 ```bash
 python3 -m http.server 8000
 ```
 
 Then visit <http://localhost:8000>.
+
+## Deploy (Cloudflare Pages)
+
+- **Build command:** *(leave blank — static site)*
+- **Build output directory:** `/` (repo root)
+- `_headers` and `404.html` are picked up automatically.
+- Once your domain is live, add `<link rel="canonical">` and `og:url` in `index.html` (commented at the top of `<head>`).
 
 ## Community
 

@@ -4,88 +4,108 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="SpiderTox Labs builds Intelli, a coding workspace for Android, and the developer tools around it.">
-<link rel="icon" type="image/svg+xml" href="assets/logo-3d.svg">
+<meta name="theme-color" content="#0A0810">
+<meta name="description" content="SpiderTox Labs builds Intelli, an open-source coding workspace for Android with coding agents, a Linux terminal, editor and browser, plus the developer tools around it.">
 <title>SpiderTox Labs — We don't chase the future. We spin it.</title>
+
+<!-- Social preview (add <link rel="canonical"> and og:url once your Cloudflare Pages URL or custom domain is live) -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SpiderTox Labs">
+<meta property="og:title" content="SpiderTox Labs — Developer tools that fit in your pocket.">
+<meta property="og:description" content="Intelli, an open-source coding workspace for Android — coding agents, a Linux terminal, an editor and a browser on the phone you already carry.">
+<meta property="og:image" content="assets/og-card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="SpiderTox Labs — We don't chase the future. We spin it.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="SpiderTox Labs — We don't chase the future. We spin it.">
+<meta name="twitter:description" content="Developer tools that fit in your pocket. Open-source coding workspace for Android.">
+<meta name="twitter:image" content="assets/og-card.jpg">
+
+<link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png">
+<link rel="preload" as="image" href="assets/spider-3d.webp" type="image/webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip-link" href="#main">Skip to content</a>
 <div id="progress" aria-hidden="true"></div>
 <canvas id="web-canvas" aria-hidden="true"></canvas>
 <div id="cursor-glow" aria-hidden="true"></div>
 
-<header>
+<header id="site-header">
   <div class="wrap nav">
     <a class="brand" href="#top" aria-label="SpiderTox Labs home">
-      <span class="logo3d logo3d-nav"><img src="assets/logo-3d.svg" alt="SpiderTox Labs 3D chrome spider logo" width="768" height="768"></span>
-      <span><span class="brand-name">SPIDERTOX</span><small>LABS</small></span>
+      <span class="logo3d logo3d-nav"><img src="assets/logo-3d.webp" alt="SpiderTox Labs 3D chrome spider logo" width="768" height="768" decoding="async"></span>
+      <span class="brand-text"><span class="brand-name">SPIDERTOX</span><small>LABS</small></span>
     </a>
-    <button class="burger" id="burger" aria-expanded="false" aria-label="Open menu">☰</button>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu">
+      <span class="burger-lines" aria-hidden="true"></span>
+    </button>
     <nav id="menu" aria-label="Main">
       <a href="#products">Products</a>
       <a href="#intelli">Intelli</a>
       <a href="#kshana">KSHANA</a>
-      <a href="#open-source">Open source</a>
       <a href="#about">About</a>
-      <a href="#privacy">Privacy</a>
-      <a href="#security">Security</a>
+      <a href="#open-source">Trust</a>
       <a href="#community">Community</a>
-      <a class="gh" href="https://github.com/spidertox" target="_blank" rel="noopener">GitHub ↗</a>
+      <a class="gh" href="https://github.com/spidertox" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
     </nav>
   </div>
 </header>
 
-<main id="top">
+<main id="main" tabindex="-1">
 
 <!-- HERO -->
-<div class="hero">
+<div class="hero" id="top">
   <div class="hero-bgword" aria-hidden="true">SPIDERTOX</div>
   <div class="hero-bgword hero-bgword-2" aria-hidden="true">LABS · LABS · LABS</div>
   <div class="wrap hero-grid">
-    <div>
+    <div class="hero-copy">
       <div class="hero-logo">
-        <span class="logo3d logo3d-hero"><img src="assets/logo-3d.svg" alt="SpiderTox Labs glossy 3D chrome hexagonal spider emblem with venom-green eyes" width="768" height="768"></span>
+        <span class="logo3d logo3d-hero"><img src="assets/logo-3d.webp" alt="SpiderTox Labs glossy 3D chrome hexagonal spider emblem with venom-green eyes" width="768" height="768" decoding="async"></span>
         <span>SPIDERTOX LABS<br>DEVELOPER TOOLS</span>
       </div>
       <p class="eyebrow">Intelli · Android coding workspace</p>
       <h1>We don't chase the future. <em>We spin it.</em></h1>
       <p class="sub">Developer tools that fit in your pocket. SpiderTox Labs builds Intelli, a coding workspace for Android, and the tools around it — coding agents, a Linux terminal, an editor and a browser, on the phone you already carry.</p>
       <div class="hero-cta">
-        <a class="btn btn-venom" href="https://github.com/spidertox/Intelli/releases" target="_blank" rel="noopener">Download Intelli ↓</a>
-        <a class="btn btn-ghost" href="https://github.com/spidertox/Intelli" target="_blank" rel="noopener">View source</a>
+        <a class="btn btn-venom" href="https://github.com/spidertox/Intelli/releases" target="_blank" rel="noopener noreferrer">Download Intelli ↓</a>
+        <a class="btn btn-ghost" href="https://github.com/spidertox/Intelli" target="_blank" rel="noopener noreferrer">View source</a>
       </div>
       <div class="hero-proof">
         <div><b>Open source</b>Code you can read</div>
         <div><b>On-device</b>Agents run on your phone</div>
         <div><b>Stable + beta</b>Two release channels</div>
       </div>
-      <button id="tilt-btn" type="button"><span class="dot" aria-hidden="true"></span>Enable 3D tilt</button>
+      <button id="tilt-btn" type="button" aria-pressed="false"><span class="dot" aria-hidden="true"></span><span class="tilt-label">Enable 3D tilt</span></button>
     </div>
 
     <div class="phone-wrap" aria-label="Interactive preview of Intelli on a phone">
       <div class="poster-card" aria-hidden="true"><span>INTELLI</span></div>
-      <img class="spider-3d" src="assets/spider-3d.svg" alt="" aria-hidden="true">
+      <img class="spider-3d" src="assets/spider-3d.webp" alt="" aria-hidden="true" width="800" height="800" decoding="async" fetchpriority="high">
       <span class="chip chip-a" aria-hidden="true"><b>◆</b> ACP agents</span>
       <span class="chip chip-b" aria-hidden="true"><b>$</b> Linux terminal</span>
       <span class="chip chip-c" aria-hidden="true"><b>✓</b> diff approved by you</span>
       <div class="phone">
         <div class="screen">
-          <div class="notch"></div>
+          <div class="notch" aria-hidden="true"></div>
           <div class="appbar">
-            <img src="assets/logo-3d.svg" alt="" width="768" height="768">
+            <img src="assets/logo-3d.webp" alt="" width="768" height="768" decoding="async">
             <b>Intelli</b><span>AGENT READY</span>
           </div>
           <div class="screen-body">
-            <div class="panel on" data-panel="agent">
+            <div class="panel on" id="panel-agent" role="tabpanel" tabindex="0" aria-labelledby="tab-agent" data-panel="agent">
               <div class="msg user"><span class="who">You</span>The settings screen crashes on open. Find it and fix it.</div>
               <div class="msg agent"><span class="who">Agent</span>Found it. A null value reaches the header before the profile loads. Patching the guard now.</div>
               <div class="term"><span class="p">$</span> grep -rn "profile.name" src/<br><span class="p">✓</span> 1 file changed · tests queued</div>
               <div class="term type-line"><span class="p">$</span> <span id="typed"></span><span class="caret" aria-hidden="true"></span></div>
             </div>
-            <div class="panel" data-panel="diff">
+            <div class="panel" id="panel-diff" role="tabpanel" tabindex="0" aria-labelledby="tab-diff" data-panel="diff" hidden>
               <div class="msg agent"><span class="who">Review the diff</span>One file. Nothing else touched.</div>
               <div class="code"><span class="dim">SettingsScreen.kt</span>
 <span class="del">- val title = profile.name</span>
@@ -93,21 +113,22 @@
 <span class="add">+   ?: "Settings"</span>
 <span class="dim">@@ header @@</span>
   Text(title)</div>
-              <div class="term" style="margin-top:12px"><span class="p">✓</span> Build passed on device</div>
+              <div class="term term-spaced"><span class="p">✓</span> Build passed on device</div>
             </div>
-            <div class="panel" data-panel="browser">
+            <div class="panel" id="panel-browser" role="tabpanel" tabindex="0" aria-labelledby="tab-browser" data-panel="browser" hidden>
               <div class="msg agent"><span class="who">Test in browser</span>Dev server is up. Opening the page inside Intelli.</div>
               <div class="code"><span class="dim">localhost:5173</span>
 <span class="add">✓ page loads</span>
 <span class="add">✓ settings opens</span>
 <span class="add">✓ no console errors</span></div>
-              <div class="term" style="margin-top:12px"><span class="p">$</span> npm run dev<br><span class="p">→</span> ready in 412 ms</div>
+              <div class="term term-spaced"><span class="p">$</span> npm run dev<br><span class="p">→</span> ready in 412 ms</div>
             </div>
           </div>
           <div class="screen-tabs" role="tablist" aria-label="Intelli preview">
-            <button role="tab" aria-selected="true" data-tab="agent">Agent</button>
-            <button role="tab" aria-selected="false" data-tab="diff">Diff</button>
-            <button role="tab" aria-selected="false" data-tab="browser">Browser</button>
+            <span class="tab-pill" aria-hidden="true"></span>
+            <button id="tab-agent" type="button" role="tab" aria-selected="true" aria-controls="panel-agent" tabindex="0" data-tab="agent">Agent</button>
+            <button id="tab-diff" type="button" role="tab" aria-selected="false" aria-controls="panel-diff" tabindex="-1" data-tab="diff">Diff</button>
+            <button id="tab-browser" type="button" role="tab" aria-selected="false" aria-controls="panel-browser" tabindex="-1" data-tab="browser">Browser</button>
           </div>
         </div>
       </div>
@@ -115,40 +136,87 @@
   </div>
 </div>
 
-<div class="marquee" aria-hidden="true"><div class="marquee-track"><span>INTELLI <i>◆</i></span><span>ANDROID <i>◆</i></span><span>CODING AGENTS <i>◆</i></span><span>LINUX TERMINAL <i>◆</i></span><span>EDITOR <i>◆</i></span><span>BROWSER <i>◆</i></span><span>OPEN SOURCE <i>◆</i></span><span>SPIDERTOX LABS <i>◆</i></span><span>INTELLI <i>◆</i></span><span>ANDROID <i>◆</i></span><span>CODING AGENTS <i>◆</i></span><span>LINUX TERMINAL <i>◆</i></span><span>EDITOR <i>◆</i></span><span>BROWSER <i>◆</i></span><span>OPEN SOURCE <i>◆</i></span><span>SPIDERTOX LABS <i>◆</i></span></div></div>
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>INTELLI <i>◆</i></span><span>ANDROID <i>◆</i></span><span>CODING AGENTS <i>◆</i></span><span>LINUX TERMINAL <i>◆</i></span><span>EDITOR <i>◆</i></span><span>BROWSER <i>◆</i></span><span>OPEN SOURCE <i>◆</i></span><span>SPIDERTOX LABS <i>◆</i></span>
+    <span>INTELLI <i>◆</i></span><span>ANDROID <i>◆</i></span><span>CODING AGENTS <i>◆</i></span><span>LINUX TERMINAL <i>◆</i></span><span>EDITOR <i>◆</i></span><span>BROWSER <i>◆</i></span><span>OPEN SOURCE <i>◆</i></span><span>SPIDERTOX LABS <i>◆</i></span>
+  </div>
+</div>
 
 <!-- DEMO -->
-<section class="demo" aria-labelledby="demo-h">
+<section class="demo" id="how-it-works" aria-labelledby="demo-h">
   <div class="wrap">
     <p class="eyebrow">How it works</p>
     <h2 id="demo-h">Three real jobs, one phone.</h2>
-    <p class="lede">Tap a step — the phone above shows what each one looks like inside Intelli.</p>
-    <div class="steps">
-      <button class="step" data-tab="agent" aria-selected="true">
-        <span class="n">01</span><h3>Ask the agent</h3>
+    <p class="lede">Tap a step to inspect it below — the hero phone preview stays synced too.</p>
+    <div class="steps" role="group" aria-label="Intelli workflow steps">
+      <button class="step" type="button" data-tab="agent" aria-pressed="true">
+        <span class="n">01</span>
+        <h3>Ask the agent</h3>
         <p>Describe the bug in plain words. The agent reads your project, finds the cause and proposes a fix.</p>
       </button>
-      <button class="step" data-tab="diff" aria-selected="false">
-        <span class="n">02</span><h3>Review the diff</h3>
+      <button class="step" type="button" data-tab="diff" aria-pressed="false">
+        <span class="n">02</span>
+        <h3>Review the diff</h3>
         <p>Every change is shown line by line before it lands. You approve what ships — the agent doesn't.</p>
       </button>
-      <button class="step" data-tab="browser" aria-selected="false">
-        <span class="n">03</span><h3>Test in the browser</h3>
+      <button class="step" type="button" data-tab="browser" aria-pressed="false">
+        <span class="n">03</span>
+        <h3>Test in the browser</h3>
         <p>Run the dev server in the terminal and open the result in Intelli's built-in browser. No laptop needed.</p>
       </button>
     </div>
+
+    <div class="demo-console" aria-live="polite">
+      <div class="demo-console-bar">
+        <span class="console-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="console-title" id="console-title">Step 01 · Agent session</span>
+        <a class="console-jump" href="#top">Hero phone ↑</a>
+      </div>
+      <div class="demo-console-body">
+        <div class="console-view on" data-console="agent">
+          <div class="console-line"><span class="p">you ›</span> The settings screen crashes on open. Find it and fix it.</div>
+          <div class="console-line"><span class="p">agent ›</span> Found it: <code>profile.name</code> is read before the profile finishes loading. Preparing a null-safe guard.</div>
+          <div class="console-line muted"><span class="p">$</span> grep -rn "profile.name" src/  →  1 file matched · tests queued</div>
+        </div>
+        <div class="console-view" data-console="diff" hidden>
+          <div class="code"><span class="dim">SettingsScreen.kt  (1 file changed)</span>
+<span class="del">- val title = profile.name</span>
+<span class="add">+ val title = profile?.name ?: "Settings"</span>
+<span class="dim">@@ header @@</span>
+  Text(title)</div>
+          <div class="console-line muted"><span class="p">✓</span> Ready for your approval · build passed on device</div>
+        </div>
+        <div class="console-view" data-console="browser" hidden>
+          <div class="console-line"><span class="p">$</span> npm run dev  →  <span class="add-inline">ready in 412 ms</span> on <code>localhost:5173</code></div>
+          <div class="code"><span class="dim">Built-in browser check</span>
+<span class="add">✓ page loads</span>   <span class="add">✓ settings opens</span>   <span class="add">✓ no console errors</span></div>
+        </div>
+      </div>
+    </div>
+
     <div class="shots">
       <div class="shots-head">
         <div><p class="eyebrow">Real screens</p><h3>Straight from Intelli</h3></div>
-        <p>Not mockups — actual screenshots from the app: an agent session in progress, and the settings that put agents, terminal and connections one tap away.</p>
+        <p>Not mockups — actual screenshots from the app, with EXIF metadata stripped. Tap either screen to inspect it full size.</p>
       </div>
       <div class="shots-grid">
         <figure class="shot">
-          <div class="shot-frame"><img src="assets/intelli-screenshot-1.svg" alt="Intelli agent chat on Android — an OpenCode session discussing a rename, with the reply box and model picker at the bottom" loading="lazy" width="918" height="1948"></div>
+          <button class="shot-btn" type="button" data-lightbox="0" aria-label="Open full-size screenshot of Intelli agent chat">
+            <span class="shot-frame">
+              <img src="assets/intelli-screenshot-1.webp" alt="Intelli agent chat on Android — an OpenCode session discussing a rename, with the reply box and model picker at the bottom" loading="lazy" decoding="async" width="918" height="1948">
+              <span class="shot-zoom" aria-hidden="true">Inspect full size ↗</span>
+            </span>
+          </button>
           <figcaption><b>◆</b> Agent chat · real session</figcaption>
         </figure>
         <figure class="shot">
-          <div class="shot-frame"><img src="assets/intelli-screenshot-2.svg" alt="Intelli settings screen — Theme, Appearance, Agents, Jarvis, Teams, Terminal and Connections" loading="lazy" width="918" height="1948"></div>
+          <button class="shot-btn" type="button" data-lightbox="1" aria-label="Open full-size screenshot of Intelli settings">
+            <span class="shot-frame">
+              <img src="assets/intelli-screenshot-2.webp" alt="Intelli settings screen — Theme, Appearance, Agents, Jarvis, Teams, Terminal and Connections" loading="lazy" decoding="async" width="918" height="1948">
+              <span class="shot-zoom" aria-hidden="true">Inspect full size ↗</span>
+            </span>
+          </button>
           <figcaption><b>◆</b> Settings · agents &amp; terminal</figcaption>
         </figure>
       </div>
@@ -176,8 +244,8 @@
           <li>Stable releases, with fixes tested on a beta channel first</li>
         </ul>
         <div class="hero-cta">
-          <a class="btn btn-venom" href="https://github.com/spidertox/Intelli/releases" target="_blank" rel="noopener">Download Intelli ↓</a>
-          <a class="btn btn-ghost" href="https://spidertox.github.io/Intelli" target="_blank" rel="noopener">Intelli website ↗</a>
+          <a class="btn btn-venom" href="https://github.com/spidertox/Intelli/releases" target="_blank" rel="noopener noreferrer">Download Intelli ↓</a>
+          <a class="btn btn-ghost" href="https://spidertox.github.io/Intelli" target="_blank" rel="noopener noreferrer">Intelli website ↗</a>
         </div>
       </div>
       <aside class="quick" aria-label="Intelli quickstart">
@@ -192,35 +260,76 @@
           <input id="dl-link" readonly value="https://github.com/spidertox/Intelli/releases" aria-label="Intelli releases link">
           <button id="copy-btn" type="button" aria-live="polite"><span class="copy-label">Copy</span><span class="copy-bubble" aria-hidden="true"></span></button>
         </div>
-        <p style="color:#7E76A0;font-size:.82rem;margin:12px 0 0">Honest limit: heavy builds are still faster on a desktop. Intelli is for real work on the move, not a claim that phones replace workstations.</p>
+        <p class="quick-note">Honest limit: heavy builds are still faster on a desktop. Intelli is for real work on the move, not a claim that phones replace workstations.</p>
       </aside>
     </article>
 
-    <p class="group-label">The Intelli family · every repository</p>
-    <div class="repo-grid">
-      <a class="repo" href="https://github.com/spidertox/Intelli" target="_blank" rel="noopener"><span><span class="kind" style="font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--venom);font-weight:600">Android app</span><h3>Intelli</h3><p>The flagship: coding agents, a real Linux terminal, editor and browser MCP on Android.</p></span><span class="go" aria-hidden="true">↗</span></a>
-      <a class="repo" href="https://github.com/spidertox/Intelli-vscode-extension" target="_blank" rel="noopener"><span><span class="kind" style="font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--venom);font-weight:600">Extension</span><h3>Intelli for VS Code</h3><p>The same agents inside the VS Code sidebar, for when you are at a desk.</p></span><span class="go" aria-hidden="true">↗</span></a>
-      <a class="repo" href="https://github.com/spidertox/Intelli-browser-extension" target="_blank" rel="noopener"><span><span class="kind" style="font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--venom);font-weight:600">Chrome extension</span><h3>Intelli Browser Bridge</h3><p>Chrome extension that connects your browser to Intelli for VS Code.</p></span><span class="go" aria-hidden="true">↗</span></a>
-      <a class="repo" href="https://github.com/spidertox/Intelli-plugins" target="_blank" rel="noopener"><span><span class="kind" style="font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--venom);font-weight:600">Ecosystem</span><h3>Intelli Plugins</h3><p>Plugins that extend what Intelli can do.</p></span><span class="go" aria-hidden="true">↗</span></a>
-      <a class="repo" href="https://github.com/spidertox/Intelli-pets" target="_blank" rel="noopener"><span><span class="kind" style="font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--venom);font-weight:600">Ecosystem</span><h3>Intelli Pets</h3><p>Pets for Intelli — a little life in your workspace.</p></span><span class="go" aria-hidden="true">↗</span></a>
-      <a class="repo" href="https://github.com/spidertox/Intelli-mini-apps" target="_blank" rel="noopener"><span><span class="kind" style="font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--venom);font-weight:600">Ecosystem</span><h3>Intelli Mini Apps</h3><p>Mini apps that run inside the Intelli ecosystem.</p></span><span class="go" aria-hidden="true">↗</span></a>
-      <a class="repo" href="https://github.com/spidertox/Intelli-languages" target="_blank" rel="noopener"><span><span class="kind" style="font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--venom);font-weight:600">Translations</span><h3>Intelli Languages</h3><p>Community translations for Intelli — Settings → Language → Get more languages.</p></span><span class="go" aria-hidden="true">↗</span></a>
-      <a class="repo" href="https://github.com/spidertox/Termux-x12" target="_blank" rel="noopener"><span><span class="kind" style="font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--venom);font-weight:600">Companion</span><h3>Termux:X12</h3><p>Companion build supporting Intelli's on-device Linux environment. Builds on upstream Termux — credit and licenses stay with its authors.</p></span><span class="go" aria-hidden="true">↗</span></a>
-      <a class="repo" href="https://github.com/spidertox/Termux-api" target="_blank" rel="noopener"><span><span class="kind" style="font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--venom);font-weight:600">Companion</span><h3>Termux:API</h3><p>Companion build supporting Intelli's on-device Linux environment. Builds on upstream Termux — credit and licenses stay with its authors.</p></span><span class="go" aria-hidden="true">↗</span></a>
-      <a class="repo" href="https://github.com/spidertox/Termux-botstrap" target="_blank" rel="noopener"><span><span class="kind" style="font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--venom);font-weight:600">Companion</span><h3>Termux Bootstrap</h3><p>Bootstrap builds supporting Intelli's on-device Linux environment. Builds on upstream Termux — credit and licenses stay with its authors.</p></span><span class="go" aria-hidden="true">↗</span></a>
+    <div class="repo-head">
+      <p class="group-label">The Intelli family · every repository</p>
+      <div class="filter-bar" role="group" aria-label="Filter repositories by category">
+        <button class="filter-pill" type="button" data-filter="all" aria-pressed="true">All <span>10</span></button>
+        <button class="filter-pill" type="button" data-filter="flagship" aria-pressed="false">Flagship <span>3</span></button>
+        <button class="filter-pill" type="button" data-filter="ecosystem" aria-pressed="false">Ecosystem <span>4</span></button>
+        <button class="filter-pill" type="button" data-filter="companion" aria-pressed="false">Companion <span>3</span></button>
+      </div>
     </div>
+    <p class="sr-only" id="filter-status" aria-live="polite">Showing 10 repositories</p>
+
+    <div class="repo-grid" id="repo-grid">
+      <a class="repo" data-category="flagship" href="https://github.com/spidertox/Intelli" target="_blank" rel="noopener noreferrer">
+        <span><span class="kind">Android app</span><h3>Intelli</h3><p>The flagship: coding agents, a real Linux terminal, editor and browser MCP on Android.</p></span>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <a class="repo" data-category="flagship" href="https://github.com/spidertox/Intelli-vscode-extension" target="_blank" rel="noopener noreferrer">
+        <span><span class="kind">Extension</span><h3>Intelli for VS Code</h3><p>The same agents inside the VS Code sidebar, for when you are at a desk.</p></span>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <a class="repo" data-category="flagship" href="https://github.com/spidertox/Intelli-browser-extension" target="_blank" rel="noopener noreferrer">
+        <span><span class="kind">Chrome extension</span><h3>Intelli Browser Bridge</h3><p>Chrome extension that connects your browser to Intelli for VS Code.</p></span>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <a class="repo" data-category="ecosystem" href="https://github.com/spidertox/Intelli-plugins" target="_blank" rel="noopener noreferrer">
+        <span><span class="kind">Ecosystem</span><h3>Intelli Plugins</h3><p>Plugins that extend what Intelli can do.</p></span>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <a class="repo" data-category="ecosystem" href="https://github.com/spidertox/Intelli-pets" target="_blank" rel="noopener noreferrer">
+        <span><span class="kind">Ecosystem</span><h3>Intelli Pets</h3><p>Companion pets that bring a little life into your Intelli workspace.</p></span>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <a class="repo" data-category="ecosystem" href="https://github.com/spidertox/Intelli-mini-apps" target="_blank" rel="noopener noreferrer">
+        <span><span class="kind">Ecosystem</span><h3>Intelli Mini Apps</h3><p>Lightweight mini apps that run right inside the Intelli ecosystem.</p></span>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <a class="repo" data-category="ecosystem" href="https://github.com/spidertox/Intelli-languages" target="_blank" rel="noopener noreferrer">
+        <span><span class="kind">Translations</span><h3>Intelli Languages</h3><p>Community translations for Intelli — Settings → Language → Get more languages.</p></span>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <a class="repo" data-category="companion" href="https://github.com/spidertox/Termux-x12" target="_blank" rel="noopener noreferrer">
+        <span><span class="kind">Companion</span><h3>Termux:X12</h3><p>X11 display companion for running graphical Linux apps alongside Intelli's terminal.</p></span>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <a class="repo" data-category="companion" href="https://github.com/spidertox/Termux-api" target="_blank" rel="noopener noreferrer">
+        <span><span class="kind">Companion</span><h3>Termux:API</h3><p>Bridges Android device APIs so terminal scripts and agents can interact with the phone.</p></span>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+      <a class="repo" data-category="companion" href="https://github.com/spidertox/Termux-botstrap" target="_blank" rel="noopener noreferrer">
+        <span><span class="kind">Companion</span><h3>Termux Bootstrap</h3><p>Bootstrap packages powering Intelli's on-device Linux environment.</p></span>
+        <span class="go" aria-hidden="true">↗</span>
+      </a>
+    </div>
+    <p class="companion-note">Companion tools build on upstream <a href="https://termux.dev" target="_blank" rel="noopener noreferrer">Termux</a> projects — full credit and licenses belong to their original authors.</p>
 
     <article class="kshana" id="kshana">
-      <img src="assets/kshana-logo.svg" alt="KSHANA gold clock logo" width="512" height="512" loading="lazy">
+      <img src="assets/kshana-logo.webp" alt="KSHANA gold clock logo" width="512" height="512" loading="lazy" decoding="async">
       <div>
         <span class="tag">Experimental · Programming language</span>
         <h3>KSHANA <span>क्षण</span></h3>
         <p>A fast, symbol-based programming language designed for AI coding agents — named for the smallest moment of time. It compiles to native binaries and is built in the open. Honest status: experimental and still maturing, not yet proven in production.</p>
       </div>
-      <a class="btn btn-gold" href="https://github.com/spidertox/kshana" target="_blank" rel="noopener">KSHANA on GitHub ↗</a>
+      <a class="btn btn-gold" href="https://github.com/spidertox/kshana" target="_blank" rel="noopener noreferrer">KSHANA on GitHub ↗</a>
     </article>
 
-    <p class="note">Every project lives on GitHub under <a href="https://github.com/spidertox" target="_blank" rel="noopener">github.com/spidertox</a>. Check each repository for its current status, license and authors before you rely on it.</p>
+    <p class="note">Every project lives on GitHub under <a href="https://github.com/spidertox" target="_blank" rel="noopener noreferrer">github.com/spidertox</a>. Check each repository for its current status, license and authors before you rely on it.</p>
   </div>
 </section>
 
@@ -232,7 +341,7 @@
     <div class="trust-grid">
       <div class="tcard">
         <h3>Source is public</h3>
-        <p>Intelli's code is on GitHub. If a claim on this page matters to you, verify it in the repository — that's what it's there for. <a href="https://github.com/spidertox/Intelli" target="_blank" rel="noopener">Browse the source ↗</a></p>
+        <p>Intelli's code is on GitHub. If a claim on this page matters to you, verify it in the repository — that's what it's there for. <a href="https://github.com/spidertox/Intelli" target="_blank" rel="noopener noreferrer">Browse the source ↗</a></p>
       </div>
       <div class="tcard">
         <h3>You approve changes</h3>
@@ -240,7 +349,7 @@
       </div>
       <div class="tcard">
         <h3>Releases you can trace</h3>
-        <p>Downloads come from GitHub releases with notes for each version — stable marked as latest, betas as pre-releases. <a href="https://github.com/spidertox/Intelli/releases" target="_blank" rel="noopener">See releases ↗</a></p>
+        <p>Downloads come from GitHub releases with notes for each version — stable marked as latest, betas as pre-releases. <a href="https://github.com/spidertox/Intelli/releases" target="_blank" rel="noopener noreferrer">See releases ↗</a></p>
       </div>
     </div>
   </div>
@@ -250,7 +359,7 @@
 <section id="about" aria-labelledby="about-h">
   <div class="wrap about-grid">
     <div class="about-logo">
-      <span class="logo3d logo3d-about"><img src="assets/logo-3d.svg" alt="SpiderTox Labs 3D logo — glossy chrome hexagonal spider emblem with glowing venom-green eyes and a green-to-violet glass diamond" width="768" height="768" loading="lazy"></span>
+      <span class="logo3d logo3d-about"><img src="assets/logo-3d.webp" alt="SpiderTox Labs 3D logo — glossy chrome hexagonal spider emblem with glowing venom-green eyes and a green-to-violet glass diamond" width="768" height="768" loading="lazy" decoding="async"></span>
       <div class="about-wordmark">SPIDERTOX <span>LABS</span></div>
       <p>EST. BY BUILDING</p>
     </div>
@@ -263,8 +372,10 @@
         <li><b>Ship, then verify</b><span>Fixes go to a beta channel and get tested before they become the stable release.</span></li>
         <li><b>No invented proof</b><span>No fake users, clients or awards. The repositories and releases are the record.</span></li>
       </ul>
-      <p style="margin-top:24px"><a class="btn btn-outline" href="https://github.com/spidertox" target="_blank" rel="noopener">Krishna on GitHub ↗</a>
-      <a class="btn btn-outline" href="https://www.instagram.com/krx.builds" target="_blank" rel="noopener">Instagram @krx.builds ↗</a></p>
+      <div class="about-cta">
+        <a class="btn btn-outline" href="https://github.com/spidertox" target="_blank" rel="noopener noreferrer">Krishna on GitHub ↗</a>
+        <a class="btn btn-outline" href="https://www.instagram.com/krx.builds" target="_blank" rel="noopener noreferrer">Instagram @krx.builds ↗</a>
+      </div>
     </div>
   </div>
 </section>
@@ -287,7 +398,7 @@
       <article class="pcard" id="security">
         <h3>Security</h3>
         <ul>
-          <li><strong>Found a vulnerability?</strong> Please report it privately first — reach Krishna via <a href="https://github.com/spidertox" target="_blank" rel="noopener">GitHub</a> or <a href="https://www.instagram.com/krx.builds" target="_blank" rel="noopener">Instagram</a> before posting details publicly.</li>
+          <li><strong>Found a vulnerability?</strong> Please report it privately first — reach Krishna via <a href="https://github.com/spidertox" target="_blank" rel="noopener noreferrer">GitHub</a> or <a href="https://www.instagram.com/krx.builds" target="_blank" rel="noopener noreferrer">Instagram</a> before posting details publicly.</li>
           <li><strong>Never post secrets</strong> — tokens, keys or sign-in links — in a public issue or screenshot.</li>
           <li><strong>Only install builds</strong> from the official GitHub releases page linked on this site.</li>
           <li><strong>Fixes ship in the open:</strong> security fixes land in a release with notes, tested on the beta channel when time allows.</li>
@@ -304,7 +415,7 @@
     <h2 id="community-h">Follow the builds. Talk to the lab.</h2>
     <p class="lede">Release announcements land on Telegram. Questions, bug reports and feedback go on Discord.</p>
     <div class="community-grid">
-      <a class="comm-card" href="https://t.me/spidertoxlabs" target="_blank" rel="noopener" aria-label="Join SpiderTox Labs on Telegram">
+      <a class="comm-card" href="https://t.me/spidertoxlabs" target="_blank" rel="noopener noreferrer" aria-label="Join SpiderTox Labs on Telegram">
         <span class="comm-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></span>
         <span>
           <h3>Telegram</h3>
@@ -313,7 +424,7 @@
         </span>
         <span class="comm-arrow" aria-hidden="true">↗</span>
       </a>
-      <a class="comm-card" href="https://discord.gg/TvtxRqtPv" target="_blank" rel="noopener" aria-label="Join SpiderTox Labs on Discord">
+      <a class="comm-card" href="https://discord.gg/TvtxRqtPv" target="_blank" rel="noopener noreferrer" aria-label="Join SpiderTox Labs on Discord">
         <span class="comm-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
         <span>
           <h3>Discord</h3>
@@ -327,14 +438,14 @@
 </section>
 
 <!-- FINAL -->
-<section class="final">
+<section class="final" aria-labelledby="final-h">
   <div class="wrap">
-    <span class="logo3d logo3d-final"><img src="assets/logo-3d.svg" alt="" width="768" height="768" loading="lazy"></span>
-    <h2>Your next commit could come from your pocket.</h2>
+    <span class="logo3d logo3d-final"><img src="assets/logo-3d.webp" alt="" width="768" height="768" loading="lazy" decoding="async"></span>
+    <h2 id="final-h">Your next commit could come from your pocket.</h2>
     <p>Download Intelli, open a real project, and give an agent a real task. If it breaks, the issue tracker is open — that's how the lab gets better.</p>
-    <div class="hero-cta" style="margin-top:28px">
-      <a class="btn btn-venom" href="https://github.com/spidertox/Intelli/releases" target="_blank" rel="noopener">Download Intelli ↓</a>
-      <a class="btn btn-ghost" href="https://github.com/spidertox/Intelli" target="_blank" rel="noopener">Star on GitHub ↗</a>
+    <div class="hero-cta final-cta">
+      <a class="btn btn-venom" href="https://github.com/spidertox/Intelli/releases" target="_blank" rel="noopener noreferrer">Download Intelli ↓</a>
+      <a class="btn btn-ghost" href="https://github.com/spidertox/Intelli" target="_blank" rel="noopener noreferrer">Star on GitHub ↗</a>
     </div>
   </div>
 </section>
@@ -346,10 +457,10 @@
     <div class="foot">
       <div>
         <div class="foot-brand">
-          <span class="logo3d logo3d-foot"><img src="assets/logo-3d.svg" alt="SpiderTox Labs 3D chrome spider logo" width="768" height="768" loading="lazy"></span>
+          <span class="logo3d logo3d-foot"><img src="assets/logo-3d.webp" alt="SpiderTox Labs 3D chrome spider logo" width="768" height="768" loading="lazy" decoding="async"></span>
           <span><b>SPIDERTOX</b><small>LABS</small></span>
         </div>
-        <p style="max-width:300px;font-size:.92rem">We don't chase the future. We spin it. Developer tools that fit in your pocket, built by Krishna and published in the open.</p>
+        <p class="foot-copy">We don't chase the future. We spin it. Developer tools that fit in your pocket, built by Krishna and published in the open.</p>
       </div>
       <div>
         <h4>Products</h4>
@@ -361,8 +472,8 @@
       </div>
       <div>
         <h4>Resources</h4>
-        <a href="https://spidertox.github.io/Intelli" target="_blank" rel="noopener">Intelli website</a>
-        <a href="https://github.com/spidertox/Intelli/releases" target="_blank" rel="noopener">Releases &amp; changelog</a>
+        <a href="https://spidertox.github.io/Intelli" target="_blank" rel="noopener noreferrer">Intelli website</a>
+        <a href="https://github.com/spidertox/Intelli/releases" target="_blank" rel="noopener noreferrer">Releases &amp; changelog</a>
         <a href="#open-source">Open source</a>
         <a href="#about">About</a>
       </div>
@@ -370,10 +481,10 @@
         <h4>Trust</h4>
         <a href="#privacy">Privacy</a>
         <a href="#security">Security</a>
-        <a href="https://github.com/spidertox" target="_blank" rel="noopener">GitHub</a>
-        <a href="https://www.instagram.com/krx.builds" target="_blank" rel="noopener">Instagram</a>
-        <a href="https://t.me/spidertoxlabs" target="_blank" rel="noopener">Telegram</a>
-        <a href="https://discord.gg/TvtxRqtPv" target="_blank" rel="noopener">Discord</a>
+        <a href="https://github.com/spidertox" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.instagram.com/krx.builds" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="https://t.me/spidertoxlabs" target="_blank" rel="noopener noreferrer">Telegram</a>
+        <a href="https://discord.gg/TvtxRqtPv" target="_blank" rel="noopener noreferrer">Discord</a>
       </div>
     </div>
     <div class="foot-base">
@@ -382,6 +493,23 @@
     </div>
   </div>
 </footer>
+
+<button id="to-top" type="button" aria-label="Back to top">↑</button>
+
+<dialog id="lightbox" class="lightbox" aria-labelledby="lightbox-caption">
+  <div class="lightbox-inner">
+    <div class="lightbox-top">
+      <span id="lightbox-counter" class="lightbox-counter">1 / 2</span>
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close screenshot viewer">✕</button>
+    </div>
+    <div class="lightbox-stage">
+      <button type="button" class="lightbox-nav prev" id="lightbox-prev" aria-label="Previous screenshot">‹</button>
+      <img id="lightbox-img" src="assets/intelli-screenshot-1.webp" alt="">
+      <button type="button" class="lightbox-nav next" id="lightbox-next" aria-label="Next screenshot">›</button>
+    </div>
+    <p id="lightbox-caption" class="lightbox-caption"></p>
+  </div>
+</dialog>
 
 <script src="script.js" defer></script>
 </body>
