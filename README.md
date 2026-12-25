@@ -65,8 +65,8 @@ The website is intentionally simple and dependency-free:
 
 - **HTML** — semantic page structure, Open Graph metadata, accessible tabs & lightbox (`index.html`, `404.html`)
 - **CSS** — consolidated dark poster + liquid-glass design system (`style.css`)
-- **JavaScript** — phone demo, synced console, lightbox, repo filters, spider-web canvas, opt-in tilt (`script.js`), and a 2D SDF smoked-glass engine (`sdf-glass.js`) for the Live Search orb and Share Bloom hub
-- **SEO & structured data** — Open Graph card (`assets/og-card.jpg`) plus JSON-LD linking SpiderTox Labs, Krishna, Intelli, and real Hacker News / DEV.to / Reddit posts
+- **JavaScript** — lightweight interactions, phone demo, synced console, lightbox, repo filters, Live Search & Share Bloom, hero-only throttled web canvas, and opt-in tilt (`script.js`)
+- **SEO & structured data** — absolute Open Graph card (`https://spidertox-labs.pages.dev/assets/og-card.jpg`), canonical URL, and JSON-LD linking SpiderTox Labs, Krishna, Intelli, and real Hacker News / DEV.to / Reddit posts
 - **Assets** — optimized, metadata-stripped WebP/PNG images and a 1200×630 social preview card (`assets/`)
 - **Hosting config** — security and caching headers for Cloudflare Pages (`_headers`)
 
@@ -78,10 +78,10 @@ No framework, no build step, no tracking scripts.
 spidertox-labs/
 ├── index.html      # Main page structure, SEO & Open Graph tags
 ├── style.css       # Design system, dark poster + liquid-glass UI
-├── script.js       # Interactions, lightbox, filters, canvas & tilt
-├── sdf-glass.js    # 2D SDF smoked optical glass (Live Search + Share Bloom)
+├── script.js       # Lightweight interactions, Live Search, Share Bloom & tilt
 ├── 404.html        # Custom 404 page
 ├── _headers        # Cloudflare Pages security & cache headers
+├── .github/workflows/deploy.yml  # Auto-deploy to Cloudflare Pages on push to main
 ├── assets/         # Optimized WebP artwork, favicons, screenshots, OG card
 └── README.md       # You are here
 ```
@@ -98,10 +98,7 @@ Then visit <http://localhost:8000>.
 
 ## Deploy (Cloudflare Pages)
 
-- **Build command:** *(leave blank — static site)*
-- **Build output directory:** `/` (repo root)
-- `_headers` and `404.html` are picked up automatically.
-- Once your domain is live, add `<link rel="canonical">` and `og:url` in `index.html` (commented at the top of `<head>`).
+Live at **<https://spidertox-labs.pages.dev/>** via GitHub Actions (`.github/workflows/deploy.yml`). Pushing to `main` stages only public site files into `_site/` and deploys automatically using repo secrets `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
 
 ## Community
 

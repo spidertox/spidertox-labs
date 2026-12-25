@@ -26,7 +26,7 @@ jobs:
       - name: Stage static site
         run: |
           mkdir -p _site
-          cp index.html 404.html style.css script.js sdf-glass.js _headers _site/
+          cp index.html 404.html style.css script.js _headers _site/
           cp -r assets _site/assets
 
       - name: Ensure Cloudflare Pages project exists
